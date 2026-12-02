@@ -32,12 +32,10 @@ The project is intended as a web-development learning project and showcases the 
 
 **Project Structure**
 IPL-Ticket-Booking-System/
-├── index.html   # Main webpage and booking interface
-├── style.css    # Website styling and layout
-├── IPL.js      # Booking interactions and price calculation
-└── README.md    # Project documentation
-
-
+├── index.html   
+├── style.css    
+├── IPL.js      
+└── README.md   
 
 
 **Getting Started
